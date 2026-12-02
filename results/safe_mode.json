@@ -1,0 +1,14 @@
+{
+  "check_mode": "SAFE",
+  "time_s": 87.8,
+  "rss_gib": 6.282482147216797,
+  "proof_kib": 82.1845703125,
+  "gas": 2068222,
+  "status": 1,
+  "runtime_bytes": 61118,
+  "calldata_bytes": 15556,
+  "logit_zk": -110.7938232421875,
+  "logit_fp32": -110.80097198486328,
+  "dev": 0.00714874267578125,
+  "logrows": 17
+}
